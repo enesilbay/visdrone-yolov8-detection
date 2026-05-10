@@ -1,0 +1,57 @@
+# Python sanal ortam
+.venv/
+venv/
+env/
+
+# Python cache dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / Editör dosyaları
+.idea/
+.vscode/
+
+# YOLO / Ultralytics çıktı klasörleri
+runs/
+weights/
+results/
+
+# Eğitim/test çıktıları
+test/
+*.log
+
+# Model dosyaları
+*.pt
+!best.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+
+# Dataset / büyük veri dosyaları
+*.zip
+*.rar
+*.7z
+datasets/
+data/
+images/
+labels/
+
+# Roboflow / indirilen dataset klasörleri
+*/train/
+*/valid/
+*/test/
+*/labels/
+*/images/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+
+# Ortam değişkenleri
+.env
+.env.local
